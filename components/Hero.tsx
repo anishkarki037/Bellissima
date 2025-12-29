@@ -25,7 +25,7 @@ export const Hero: React.FC = () => {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-zinc-200 w-fit bg-white/50 backdrop-blur-sm">
             <span className="w-2 h-2 rounded-full bg-black animate-pulse"></span>
-            <span className="text-xs font-medium tracking-wide uppercase text-zinc-600">Enrollment Open 2024</span>
+            <span className="text-xs font-medium tracking-wide uppercase text-zinc-600">Enrollment Open 2026</span>
           </div>
 
           {/* Heading */}
@@ -72,10 +72,10 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Right Column: Visuals */}
-        <div className="lg:col-span-6 relative h-[600px] w-full hidden md:block">
+        <div className="lg:col-span-6 relative h-[420px] md:h-[600px] w-full block">
           
-          {/* Main Large Image */}
-          <div className="absolute right-0 top-0 w-[85%] h-[550px] rounded-[3rem] overflow-hidden shadow-2xl z-10">
+          {/* Main Large Image (responsive sizes) */}
+          <div className="absolute right-0 top-0 w-full md:w-[85%] h-[420px] md:h-[550px] rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl z-10">
             <img 
               src={bg1} 
               alt="Beauty Academy Student" 
@@ -85,8 +85,8 @@ export const Hero: React.FC = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
           </div>
 
-          {/* Secondary Floating Image */}
-          <div className="absolute bottom-12 left-0 w-64 h-72 rounded-[2rem] overflow-hidden border-8 border-white shadow-xl z-20">
+          {/* Secondary Floating Image (hidden on small screens) */}
+          <div className="absolute bottom-6 left-1/2 md:left-0 transform -translate-x-1/2 md:translate-x-0 md:bottom-12 w-56 md:w-64 h-64 md:h-72 rounded-[1.5rem] md:rounded-[2rem] overflow-hidden border-8 border-white shadow-xl z-20 hidden md:block">
             <img 
               src={bg2} 
               alt="Makeup Application" 
@@ -94,9 +94,9 @@ export const Hero: React.FC = () => {
             />
           </div>
 
-          {/* Decorative Label */}
-          <div className="absolute top-24 -left-6 bg-white py-4 px-6 rounded-xl shadow-xl z-30 flex flex-col items-center border border-zinc-100 rotate-[-6deg]">
-            <span className="text-3xl font-serif italic font-bold">#1</span>
+          {/* Decorative Label (repositioned for small screens) */}
+          <div className="absolute top-8 md:top-24 left-1/2 md:-left-6 transform -translate-x-1/2 md:translate-x-0 bg-white py-3 px-5 md:py-4 md:px-6 rounded-xl shadow-xl z-30 flex flex-col items-center border border-zinc-100 rotate-[-6deg]">
+            <span className="text-2xl md:text-3xl font-serif italic font-bold">#1</span>
             <span className="text-[10px] uppercase tracking-widest text-zinc-500 mt-1">Academy</span>
           </div>
 

@@ -80,7 +80,7 @@ export const Navbar: React.FC = () => {
             ))}
           </div>
           <div className="mt-auto">
-            <p className="text-sm text-zinc-400">© 2024 Bellissima Academy</p>
+            <p className="text-sm text-zinc-400">© 2026 Bellissima Academy</p>
           </div>
         </div>
       )}
